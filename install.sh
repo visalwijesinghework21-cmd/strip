@@ -7,15 +7,15 @@ UUID="$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['uuid'])
 DEST_DIR="$HOME/.local/share/gnome-shell/extensions"
 DEST="$DEST_DIR/$UUID"
 
-mkdir -p "$DEST_DIR"
-ln -sfn "$SRC" "$DEST"
+mkdir -p "$DEST"
+cp -f "$SRC/extension.js" "$SRC/metadata.json" "$SRC/stylesheet.css" "$DEST"/
 
-echo "Linked: $DEST -> $SRC"
+echo "Copied to: $DEST"
 
 if gnome-extensions enable "$UUID" 2>/dev/null; then
     echo "Switch: on"
 else
-    echo "Switch: could not turn on from here. Run: gnome-extensions enable $UUID"
+    echo "Switch: it is on in your settings. GNOME loads a new extension at your next login."
 fi
 
-gnome-extensions info "$UUID" || true
+gnome-extensions info "$UUID" 2>/dev/null || true

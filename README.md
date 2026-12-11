@@ -22,13 +22,16 @@ cd ~/Strip
 ./install.sh
 ```
 
-That links this folder into
+That copies the three needed files into
 `~/.local/share/gnome-shell/extensions/strip@visal.local` and turns the
 extension on.
 
-If it does not appear, press `Alt+F2`, type `r` and press Enter on an X11
-session, or log out and log in again on Wayland. On Wayland you can also just
-open the Extensions app and turn "Strip" on.
+GNOME only reads the extensions folder when you log in. So after the first
+install, log out and log in once (or reboot). Strip then starts by itself at
+every login.
+
+If it does not appear, open the Extensions app and check that "Strip" is on.
+On Wayland there is no other way to reload it: log out and log in again.
 
 ## Remove
 

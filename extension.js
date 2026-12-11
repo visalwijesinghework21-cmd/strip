@@ -72,7 +72,7 @@ class StripButton extends PanelMenu.Button {
             style_class: 'strip-panel-label',
             y_align: Clutter.ActorAlign.CENTER,
         });
-        this._label.clutter_text.set_ellipsize(Pango.EllipsizeMode.END);
+        this._label.clutter_text.set_ellipsize(Pango.EllipsizeMode.NONE);
         this.add_child(this._label);
 
         this.menu.actor.add_style_class_name('strip-menu');
@@ -481,7 +481,10 @@ class StripButton extends PanelMenu.Button {
         const track = this._readTrack(proxy);
         if (proxy && track.title) {
             const mark = track.status === 'Playing' ? '▶' : '⏸';
-            parts.push(`${mark} ${track.title}${track.artist ? ` — ${track.artist}` : ''}`);
+            let line = `${track.title}${track.artist ? ` — ${track.artist}` : ''}`;
+            if (line.length > 42)
+                line = `${line.slice(0, 41).trimEnd()}…`;
+            parts.push(`${mark} ${line}`);
         } else {
             parts.push('♪ Nothing playing');
         }
@@ -490,7 +493,7 @@ class StripButton extends PanelMenu.Button {
         if (this._batteryPct !== null)
             parts.push(`${this._batteryPct}%`);
 
-        this._label.text = parts.join('   ·   ');
+        this._label.text = parts.join('  ·  ');
     }
 
     destroy() {
