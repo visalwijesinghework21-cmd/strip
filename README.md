@@ -22,9 +22,9 @@ cd ~/Strip
 ./install.sh
 ```
 
-That copies the three needed files into
-`~/.local/share/gnome-shell/extensions/strip@visal.local` and turns the
-extension on.
+That makes a link at
+`~/.local/share/gnome-shell/extensions/strip@visal.local` that points back to
+this folder, and turns the extension on.
 
 GNOME only reads the extensions folder when you log in. So after the first
 install, log out and log in once (or reboot). Strip then starts by itself at
@@ -38,6 +38,8 @@ On Wayland there is no other way to reload it: log out and log in again.
 1. Turn the switch off: `gnome-extensions disable strip@visal.local`
    (or use the Extensions app).
 2. Delete the folder: `rm -rf ~/Strip`
+3. Remove the dead link:
+   `rm ~/.local/share/gnome-shell/extensions/strip@visal.local`
 
 ## Files
 
