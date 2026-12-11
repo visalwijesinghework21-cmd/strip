@@ -1,0 +1,8 @@
+{
+  "uuid": "strip@visal.local",
+  "name": "Strip",
+  "description": "A thin dark bar in the top bar: what is playing, a 20 minute timer, the time and day, and the battery.",
+  "shell-version": ["46"],
+  "version": 1,
+  "url": "https://github.com/visalwijesinghework21-cmd/strip"
+}

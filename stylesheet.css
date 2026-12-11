@@ -1,0 +1,109 @@
+.strip-panel-label {
+    color: #e9eaef;
+    font-size: 11.5px;
+    font-weight: 500;
+    max-width: 360px;
+    padding: 0 4px;
+}
+
+/* the drop-down panel */
+.strip-menu .popup-menu-content {
+    background-color: rgba(12, 13, 16, 0.97);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+}
+
+.strip-menu .popup-menu-item,
+.strip-item {
+    padding: 0;
+    spacing: 0;
+}
+
+.strip-root {
+    padding: 14px 18px;
+    spacing: 26px;
+    min-width: 540px;
+}
+
+.strip-col {
+    spacing: 3px;
+}
+
+.strip-right {
+    min-width: 190px;
+}
+
+.strip-eyebrow {
+    color: #7f8492;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 2px;
+}
+
+.strip-title {
+    color: #f4f5f8;
+    font-size: 15px;
+    font-weight: 700;
+    max-width: 320px;
+}
+
+.strip-artist {
+    color: #a4a9b6;
+    font-size: 12px;
+    max-width: 320px;
+}
+
+.strip-controls {
+    spacing: 8px;
+    margin-top: 10px;
+}
+
+.strip-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    color: #f4f5f8;
+    font-size: 12px;
+    padding: 5px 11px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.strip-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.strip-btn:active {
+    background-color: rgba(255, 255, 255, 0.26);
+}
+
+.strip-timer-btn {
+    font-size: 11.5px;
+    color: #cfd3dd;
+}
+
+.strip-clock {
+    color: #f4f5f8;
+    font-size: 26px;
+    font-weight: 300;
+    text-align: right;
+}
+
+.strip-date {
+    color: #a4a9b6;
+    font-size: 11.5px;
+    text-align: right;
+}
+
+.strip-battery {
+    color: #cfd3dd;
+    font-size: 11.5px;
+    text-align: right;
+    margin-top: 6px;
+}
+
+.strip-warn {
+    color: #f5c26b;
+    font-size: 11.5px;
+    text-align: right;
+}
